@@ -1,9 +1,16 @@
 # AI assistance disclosure
 
-ChatGPT assisted with interpreting the assignment, proposing a single-host queue architecture, drafting the FastAPI application, worker, proxy, monitoring, tests, diagrams and documentation, and executing local test scripts. Its output was checked against the supplied assignment and actual process output. I must review the source, reproduce the important tests on my machine, and record only what I independently verify before submitting. I will not claim that I independently wrote or tested code that I have not reviewed. No AI service credentials, customer data or paid generation were used.
+I used ChatGPT to interpret the assignment, propose the architecture, draft the FastAPI application, worker, infrastructure configuration, monitoring, tests, diagrams and documentation, and execute the initial local-process tests.
 
-Candidate independent verification (complete before submitting):
-- [ ] Explain the queue transaction, idempotency key, lease and credit accounting in my own words.
-- [ ] Run the Docker Compose deployment and one 30-second job, retry and failed job.
-- [ ] Run CI scans, k6 burst test and capture browser dashboard/alert screenshots.
-- [ ] Review the postmortem actions and findings; update any remaining limitations based on measurements.
+I subsequently ran the Docker Compose deployment on my Windows laptop and tested normal generation, retry, terminal failure, credit handling, monitoring incident and recovery, and the 50-user k6 burst. I also ran bounded HTTP authorization and rate-limit checks. My terminal output and browser screenshots are included in the evidence folder. GitHub Actions completed a successful workflow run, whose logs ChatGPT helped inspect.
+
+No real customer data, AI service credentials or paid generation APIs were used. The generation is simulated. AI assistance is not a substitute for my own understanding of the implementation.
+
+## Verification checklist
+
+- [x] Run the Docker deployment and exercise success, retry and failure.
+- [x] Run k6, check the drained queue and capture browser monitoring/incident screenshots.
+- [x] Verify owner isolation, authentication, admin access and rate limiting on the local demo.
+- [x] Record the successful CI run and remaining scan findings.
+- [ ] Personally review the source and explain queue transactions, idempotency, leases and credit accounting in my own words.
+- [ ] Review the postmortem and remaining limitations before submission.
