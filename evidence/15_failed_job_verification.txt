@@ -1,0 +1,10 @@
+Local failed job verification | 30 December 2026
+Observed terminal output in the screenshot supplied by Deepak Singh:
+id: 7f6d208d82674486a7d381f1b0737852
+status: failed
+attempts: 2
+result: empty/null
+
+The original screenshot is excluded because it showed private credentials.
+The credit screenshot shows 6 credits and 0 reserved after failure.
+This is a text transcription of the observed result, not a screenshot.

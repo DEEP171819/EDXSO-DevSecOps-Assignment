@@ -1,0 +1,14 @@
+{
+  "generation_seconds": 30,
+  "accepted_seconds": 0.012,
+  "completed_observed_seconds": 30.191,
+  "before_completion": {
+    "credits": 10,
+    "reserved": 1
+  },
+  "after_completion": {
+    "credits": 9,
+    "reserved": 0
+  },
+  "status": "succeeded"
+}

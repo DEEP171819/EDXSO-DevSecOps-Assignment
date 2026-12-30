@@ -1,0 +1,16 @@
+digraph G {
+ graph [rankdir=TB,bgcolor=white,pad=.3,nodesep=.4,ranksep=.5,label="Trust boundaries and controls",labelloc=t,fontname="Arial Bold",fontsize=22];
+ node [shape=box,style="rounded,filled",fontname=Arial,fontsize=12,color="#55748e",fillcolor="#eef4fa",margin=".20,.11"];
+ edge [fontname=Arial,fontsize=10,color="#55748e"];
+ subgraph cluster_public {label="Untrusted client";style="rounded,dashed";labeljust=l;fontsize=15;color="#d29b48"; browser[label="Browser / automated agent\nPublic HTML + JS, own data only"];}
+ subgraph cluster_edge {label="Edge boundary";style="rounded,dashed";labeljust=l;fontsize=15;color="#d29b48"; proxy[label="Nginx\nBody limit, methods, IP throttle"];}
+ subgraph cluster_private {label="Private service boundary";style="rounded,dashed";labeljust=l;fontsize=15;color="#2a795d"; auth[label="API\nSigned bearer token, input schema,\nowner scope, per-user throttle"]; admin[label="Admin metrics\nRole check"]; worker[label="Worker\nServer-side generation logic"]; db[label="Volume / SQLite\n0600 file, non-root user,\natomic credits and leases",fillcolor="#e4f1e7"]; probe[label="Synthetic monitor\nNo user secret"]; }
+ CI[label="GitHub Actions\nDependency, secret, image scans",fillcolor="#f4efdf"];
+ browser -> proxy -> auth;
+ auth -> admin [label="Admin identity only"];
+ auth -> db [label="Parameterized SQL"];
+ worker -> db [label="Private access"];
+ probe -> proxy [label="Public probe"];
+ probe -> db [label="Write metrics"];
+ CI -> auth [style=dashed,label="Release gates"];
+}

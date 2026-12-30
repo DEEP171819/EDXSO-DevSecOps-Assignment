@@ -1,0 +1,49 @@
+services:
+  api:
+    image: studio-demo:${STUDIO_TAG:-local}
+    build: .
+    environment:
+      TOKEN_SECRET: ${TOKEN_SECRET:?Set TOKEN_SECRET in .env}
+      PUBLIC_API_BASE: ${PUBLIC_API_BASE:-/api}
+    volumes:
+      - data:/data
+    networks: [private]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/probe')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  worker:
+    image: studio-demo:${STUDIO_TAG:-local}
+    command: ["python","-m","app.worker"]
+    environment:
+      GENERATION_SECONDS: ${GENERATION_SECONDS:-30}
+      WORKER_SLOTS: ${WORKER_SLOTS:-4}
+    volumes:
+      - data:/data
+    depends_on:
+      api:
+        condition: service_healthy
+    networks: [private]
+  probe:
+    image: studio-demo:${STUDIO_TAG:-local}
+    command: ["python","-m","app.monitor"]
+    environment:
+      PROBE_URL: http://edge:8080
+    volumes:
+      - data:/data
+    depends_on: [edge]
+    networks: [private]
+  edge:
+    image: nginx:1.27-alpine
+    volumes:
+      - ./infra/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on:
+      api:
+        condition: service_healthy
+    networks: [private]
+networks:
+  private:
+volumes:
+  data:

@@ -1,0 +1,46 @@
+{
+  "request_rate": 0.83,
+  "error_rate": 0.0,
+  "p95_ms": 212.45,
+  "queue_length": 0,
+  "running": 0,
+  "succeeded": 50,
+  "failed": 0,
+  "job_failure_rate": 0.0,
+  "workers": 1,
+  "probe": "Frontend configuration and API reachable",
+  "alerts": [
+    {
+      "name": "Broken generation journey",
+      "firing": false,
+      "action": "Check frontend API base / edge; roll back"
+    },
+    {
+      "name": "Worker missing",
+      "firing": false,
+      "action": "Check worker logs and restart; reconcile leases"
+    },
+    {
+      "name": "API server errors",
+      "firing": false,
+      "action": "Inspect request logs and recent deployments"
+    },
+    {
+      "name": "Queue backlog",
+      "firing": false,
+      "action": "Check worker capacity and database locks"
+    },
+    {
+      "name": "Repeated access denials",
+      "firing": false,
+      "action": "Review request IDs and user authorization"
+    },
+    {
+      "name": "Rate limit triggered",
+      "firing": false,
+      "action": "Review access patterns and edge rate limits"
+    }
+  ],
+  "access_denials": 0,
+  "rate_limits": 0
+}

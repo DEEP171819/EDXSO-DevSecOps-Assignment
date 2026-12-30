@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="api-base" content="__API_BASE__"><title>Video Studio Demo</title>
+<style>
+body{font:16px system-ui,sans-serif;background:#f1f5f9;color:#172337;margin:0}main{max-width:720px;padding:48px 24px;margin:auto}h1{font-size:32px;margin:0 0 8px}p{color:#53657b}section{background:white;border:1px solid #dce3ec;border-radius:12px;padding:24px;margin-top:24px}label{display:block;font-weight:600;margin:14px 0 6px}input,select,textarea,button{font:inherit;padding:10px;border:1px solid #b8c5d4;border-radius:6px;box-sizing:border-box;width:100%}button{background:#174b7c;color:white;border:0;margin-top:14px;cursor:pointer}textarea{min-height:88px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eef2f7;padding:12px;border-radius:6px}a{color:#174b7c}
+</style></head><body><main><h1>Video Studio Demo</h1><p>Fictional generation service. No paid models or real customer data.</p><section><label for="token">Demo access token</label><input id="token" type="password" autocomplete="off"><label for="prompt">Video brief</label><textarea id="prompt">Create a sample product video</textarea><label for="mode">Simulation</label><select id="mode"><option value="success">Success</option><option value="retry">Retry once</option><option value="fail">Fail after retries</option></select><button id="generate">Generate video</button><button id="balance">Check credits</button><pre id="output" aria-live="polite">Ready</pre></section><p><a href="/ops">Operations dashboard</a></p></main>
+<script>
+const $=id=>document.getElementById(id), base=document.querySelector('meta[name="api-base"]').content;
+let job=null,key=null,timer;
+async function call(path, options={}) {
+  if(base!=="/api") throw Error("Invalid API configuration");
+  const res=await fetch(base+path,{...options,headers:{"Authorization":"Bearer "+$("token").value,...options.headers}});
+  const data=await res.json(); if(!res.ok) throw Error(data.detail||res.status); return data;
+}
+async function poll(){
+  try{const data=await call("/jobs/"+job); $("output").textContent=JSON.stringify(data,null,2);
+    if(["failed","succeeded"].includes(data.status)){clearInterval(timer);key=null;$("generate").disabled=false;}
+  }catch(e){$("output").textContent=e.message;clearInterval(timer);$("generate").disabled=false;}
+}
+$("generate").onclick=async()=>{clearInterval(timer);key=key||crypto.randomUUID();$("generate").disabled=true;
+  try{const data=await call("/generate",{method:"POST",headers:{"Content-Type":"application/json","Idempotency-Key":key},body:JSON.stringify({prompt:$("prompt").value,mode:$("mode").value})});job=data.job_id;
+    $("output").textContent="Job accepted: "+job;timer=setInterval(poll,4000); await poll();
+  }catch(e){$("output").textContent=e.message;$("generate").disabled=false;}
+};
+$("balance").onclick=async()=>{try{$("output").textContent=JSON.stringify(await call("/account"),null,2);}catch(e){$("output").textContent=e.message;}};
+</script></body></html>

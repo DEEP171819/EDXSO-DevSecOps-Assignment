@@ -1,0 +1,21 @@
+Local Docker / k6 burst | 30 December 2026
+Copied from Deepak Singh's provided terminal output (text, not screenshot).
+
+VUs: 50
+Iterations: 50 complete, 0 interrupted
+Checks: 50/50 succeeded (100%)
+HTTP requests: 50
+HTTP failures: 0/50 (0%)
+Throughput: 56.679723 requests/s
+HTTP request duration:
+  average 785.43 ms
+  minimum 690.09 ms
+  median 771.92 ms
+  maximum 877.23 ms
+  p90 876.46 ms
+  p95 876.88 ms
+Wall time reported by k6: 0.9 seconds
+
+Queue drain evidence: dashboard showed 54 successful jobs (4 before
+the test), no queued or running jobs, one healthy worker, job failure
+rate 3.57% reflecting the two prior intentional failures.

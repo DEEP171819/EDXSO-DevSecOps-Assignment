@@ -1,0 +1,9 @@
+test_expired_lease_and_stale_worker (test_queue.QueueTests.test_expired_lease_and_stale_worker) ... ok
+test_failure_and_retry (test_queue.QueueTests.test_failure_and_retry) ... ok
+test_idempotency_and_success (test_queue.QueueTests.test_idempotency_and_success) ... ok
+test_owner_isolation_and_over_reservation (test_queue.QueueTests.test_owner_isolation_and_over_reservation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.035s
+
+OK

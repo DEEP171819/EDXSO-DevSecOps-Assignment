@@ -1,0 +1,2 @@
+{"event": "job_started", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "attempt": 1}
+{"event": "job_finished", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "success": true, "committed": true}

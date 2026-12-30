@@ -1,0 +1,17 @@
+{
+  "object_access": {
+    "before": "Unscoped SQL fixture returns the synthetic job to any caller",
+    "after_cross_user": 404,
+    "after_owner": 200
+  },
+  "rate_limit": {
+    "before_fixture_accepted": 35,
+    "after_accepted": 29,
+    "after_throttled": 6,
+    "requests": 35
+  },
+  "unauthenticated": 401,
+  "non_admin_ops": 403,
+  "unexpected_field": 422,
+  "duplicate_same_job": true
+}

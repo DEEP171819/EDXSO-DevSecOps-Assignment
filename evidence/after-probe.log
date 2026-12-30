@@ -1,0 +1,3 @@
+{"event": "synthetic_probe", "ok": true, "detail": "Frontend configuration and API reachable"}
+{"event": "synthetic_probe", "ok": true, "detail": "Frontend configuration and API reachable"}
+{"event": "synthetic_probe", "ok": false, "detail": "Frontend API base is not same-origin /api"}

@@ -1,0 +1,58 @@
+INFO:     Started server process [7]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+{"event": "request", "request_id": "1d057b238b3b4e1eb6087e2a271165a1", "job_id": "cdb316367884402d9bb6449a5106fbd3", "path": "/api/generate", "status": 202, "ms": 368.77}
+{"event": "request", "request_id": "3a964de12c23451eb3e0f14e2ac16ac9", "job_id": "914c482430de4644bad2c060d2069001", "path": "/api/generate", "status": 202, "ms": 369.16}
+{"event": "request", "request_id": "c4b349eef58744598a03e67c6fa9be76", "job_id": "c3560d64cbe64251b481252775f3cf6c", "path": "/api/generate", "status": 202, "ms": 369.97}
+{"event": "request", "request_id": "e9884b6c5fb044f89f4ad3fc055b6b4b", "job_id": "2a30a1520e004da4a5c1c412c9af29bd", "path": "/api/generate", "status": 202, "ms": 370.59}
+{"event": "request", "request_id": "5a40703f5ad04290af0e3779fe5fd602", "job_id": "340a9c29a10846c7849530b0491ca002", "path": "/api/generate", "status": 202, "ms": 611.8}
+{"event": "request", "request_id": "c8dc0de3483f4aeeb19dae9207363105", "job_id": "fb3d0858cc504d6eab362deab23bd718", "path": "/api/generate", "status": 202, "ms": 612.47}
+{"event": "request", "request_id": "eeb13c6755454e83bafe74131b7406ce", "job_id": "937e8799db734a158239674fa2041a11", "path": "/api/generate", "status": 202, "ms": 613.33}
+{"event": "request", "request_id": "fc2ff1fc174a463aa3116910c9d8087f", "job_id": "79dddf13a4684e6ea5af7c377b3a4df2", "path": "/api/generate", "status": 202, "ms": 621.1}
+{"event": "request", "request_id": "d2d7057ab38e43669e43f4747bbda61c", "job_id": "0c21dd6c822f4cff9a82c0db685c833e", "path": "/api/generate", "status": 202, "ms": 864.59}
+{"event": "request", "request_id": "8420ead3f78a4fdb9e167cf872560ddf", "job_id": "11839ecfbf5a4fb7b243e86f8c14a2d4", "path": "/api/generate", "status": 202, "ms": 876.3}
+{"event": "request", "request_id": "8062f8ce9cd7445ba337744bea733b35", "job_id": "bb900751e56145468ddea5af99a66fff", "path": "/api/generate", "status": 202, "ms": 879.42}
+{"event": "request", "request_id": "2da1a58c2b4e414fb01f92fbcb5b4cfb", "job_id": "6b4e151313c149349fccc05eefc2248e", "path": "/api/generate", "status": 202, "ms": 894.36}
+{"event": "request", "request_id": "5b544f561c1c42e1bf30d862bc928f4e", "job_id": "9d40d8407dda4b768b01ed9fe960469f", "path": "/api/generate", "status": 202, "ms": 1090.59}
+{"event": "request", "request_id": "9ebba26311d3459cac230dd808a0f8c9", "job_id": "229e94d684774ea2af0de9d0dbb9c47e", "path": "/api/generate", "status": 202, "ms": 1092.29}
+{"event": "request", "request_id": "00c798f3858a402ab43bca8ba37158c7", "job_id": "1f7d304a709342d0a850b2978264f43f", "path": "/api/generate", "status": 202, "ms": 1093.5}
+{"event": "request", "request_id": "cf7408fd06864cc183ae4c8ada547723", "job_id": "f5c0a720c13a4fd9918d0f24bd08c842", "path": "/api/generate", "status": 202, "ms": 1094.74}
+{"event": "request", "request_id": "61fa2949e213424ca5546a8e01b7fb20", "job_id": "85b7311d95224815ab487359e25bea38", "path": "/api/generate", "status": 202, "ms": 1436.19}
+{"event": "request", "request_id": "3d41c2a02dea4df5a4e4b1a1959d8c59", "job_id": "336396845f6046e69b127b20e28ccb8c", "path": "/api/generate", "status": 202, "ms": 1442.25}
+{"event": "request", "request_id": "aeda36ac63b64b57b7c2a15a2cf5c400", "job_id": "a204ce7d287143058d86f625da738d95", "path": "/api/generate", "status": 202, "ms": 1442.81}
+{"event": "request", "request_id": "24c2b26bcf7e416c8eca7c721e93726d", "job_id": "37e32331c7cd4b35be4264c28aa9e7c8", "path": "/api/generate", "status": 202, "ms": 1447.05}
+{"event": "request", "request_id": "aae5990a52794120890ccab18cfbe2e6", "job_id": "96d7b623692f40fd83ca46556a4b6880", "path": "/api/generate", "status": 202, "ms": 1715.79}
+{"event": "request", "request_id": "2f3e3e75393f44009eb1175a6998a0da", "job_id": "fdde70c42fd1451da9ff888987d7cbf5", "path": "/api/generate", "status": 202, "ms": 1715.32}
+{"event": "request", "request_id": "042c02d1c8d14994a9786d1e86c3af82", "job_id": "f88caaedcb4d4bb9b941b12fd6547d5b", "path": "/api/generate", "status": 202, "ms": 1721.62}
+{"event": "request", "request_id": "1b029181b5014053a42651baf86a6559", "job_id": "57bef521d53f4b0d9cf6dd7067f67c02", "path": "/api/generate", "status": 202, "ms": 1723.32}
+{"event": "request", "request_id": "1a6ddbf3026a46ab8eeccd95948e3019", "job_id": "07f06ccb611b4430b703eb076f3cad22", "path": "/api/generate", "status": 202, "ms": 1929.02}
+{"event": "request", "request_id": "0cd1585b1bb04ba6b011e2b4dc5662e6", "job_id": "a880a06ec04d45dfae0f47e3f79b9c0f", "path": "/api/generate", "status": 202, "ms": 1929.7}
+{"event": "request", "request_id": "6993e61773b845ec8982988f6b59518e", "job_id": "30d6eded0b04420c8bb614a75f1cb34c", "path": "/api/generate", "status": 202, "ms": 1931.98}
+{"event": "request", "request_id": "9b65ba1a8ffa46859696af34990550ea", "job_id": "e1a7192d406e47e5913ed116dee950d3", "path": "/api/generate", "status": 202, "ms": 1932.43}
+{"event": "request", "request_id": "827817b8cd384ae2a757047c8f634d3b", "job_id": "ee827aade130429b93e5d17bdee9928f", "path": "/api/generate", "status": 202, "ms": 2187.35}
+{"event": "request", "request_id": "ccb390d0c22a41c5b0264ca448d742ca", "job_id": "abe79741772b4f25925b5d3a3cc86fbb", "path": "/api/generate", "status": 202, "ms": 2190.39}
+{"event": "request", "request_id": "669a8abda5524f5898912523579f3dc3", "job_id": "9a8703bb9db84660bd102074f6f9ed8a", "path": "/api/generate", "status": 202, "ms": 2188.86}
+{"event": "request", "request_id": "3b103221145648789473df40cc22e430", "job_id": "82775f74573b472d9dd48c82e4a2683d", "path": "/api/generate", "status": 202, "ms": 2189.96}
+{"event": "request", "request_id": "0ae0ec0127944a1aaceb5f60754d1455", "job_id": "82c885e414684bf78dd7b8ad8443f587", "path": "/api/generate", "status": 202, "ms": 2410.9}
+{"event": "request", "request_id": "f7e561d686774efa95fe4fc54e1fa12e", "job_id": "2c144d57303d48c19e600bbf3b3c4033", "path": "/api/generate", "status": 202, "ms": 2411.45}
+{"event": "request", "request_id": "81c91a3df17a416eb6121854acc86def", "job_id": "ef0aac61aff24071995f5d22f9cd7189", "path": "/api/generate", "status": 202, "ms": 2414.87}
+{"event": "request", "request_id": "64feb33010584c3abc4c47fcd21a448b", "job_id": "0882ab88da094719ae9c74f3d1a3bcd6", "path": "/api/generate", "status": 202, "ms": 2413.93}
+{"event": "request", "request_id": "34bd10808cdc4c6fa6f10469ac8e8498", "job_id": "06949bdd00d640ce8447bd2b2c398c2d", "path": "/api/generate", "status": 202, "ms": 2680.0}
+{"event": "request", "request_id": "b6e56f74b8d94b519137f06c64441bea", "job_id": "e9f3ca5907004418b79b1a3492deb6be", "path": "/api/generate", "status": 202, "ms": 2685.17}
+{"event": "request", "request_id": "a636b6e6febe46179548a4568b0e6169", "job_id": "44e396ce59424dd0a0536ff801655cc4", "path": "/api/generate", "status": 202, "ms": 2729.79}
+{"event": "request", "request_id": "b5e445da473b4e81b1538fae2589c393", "job_id": "521b81130d4c4c51acb2d39c02c56dfd", "path": "/api/generate", "status": 202, "ms": 2721.67}
+{"event": "request", "request_id": "f0ca6729023d48abb1b8d2e48785054f", "job_id": "ca20397fc4e94e8dbbbb30ebde3f0d6a", "path": "/api/generate", "status": 202, "ms": 2918.13}
+{"event": "request", "request_id": "47390e9bf5ad4a5592c16d86a5bec994", "job_id": "04e901a7272d4bb6aa0494da8925f168", "path": "/api/generate", "status": 202, "ms": 2920.86}
+{"event": "request", "request_id": "df0c05bcf4474e0eadb9313af42b489e", "job_id": "a523c24a4b994575a6efaf9e55eb81f0", "path": "/api/generate", "status": 202, "ms": 2930.31}
+{"event": "request", "request_id": "e37d0d85f5e74291adaee2812123ef56", "job_id": "75cc4f6ecf2845658d72d7def96ec498", "path": "/api/generate", "status": 202, "ms": 2942.02}
+{"event": "request", "request_id": "f3790dd087b24cafbbb1b2c6ee1959b4", "job_id": "3522b56fb7104b9a8bc44b017099eabb", "path": "/api/generate", "status": 202, "ms": 3160.98}
+{"event": "request", "request_id": "db740b0894cd4d949903c64c8657f241", "job_id": "980f307a61f84c618ef7a1307d24e771", "path": "/api/generate", "status": 202, "ms": 3166.88}
+{"event": "request", "request_id": "6217775c37b44108827fd0e8b6f532f9", "job_id": "d247f784ba3c4aa59f2ccc6610b61709", "path": "/api/generate", "status": 202, "ms": 3193.59}
+{"event": "request", "request_id": "bfb197b25c334ac8abbcc72b71e31f8a", "job_id": "421c4fdbecdd4ad383ba5b49ceed2be2", "path": "/api/generate", "status": 202, "ms": 3206.8}
+{"event": "request", "request_id": "a728903235ed4961bf8ed28f5b65afb3", "job_id": "686201894e4541d0906faddc20a42ce5", "path": "/api/generate", "status": 202, "ms": 3432.09}
+{"event": "request", "request_id": "4da48988986d4746b454f5eb2d129033", "job_id": "2d31446f09f342e2bbd6fa4e70911377", "path": "/api/generate", "status": 202, "ms": 3432.93}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7]

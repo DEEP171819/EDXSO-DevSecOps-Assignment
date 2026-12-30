@@ -1,0 +1,46 @@
+{
+  "request_rate": 1.52,
+  "error_rate": 0.0,
+  "p95_ms": 208.06,
+  "queue_length": 0,
+  "running": 0,
+  "succeeded": 51,
+  "failed": 0,
+  "job_failure_rate": 0.0,
+  "workers": 1,
+  "probe": "Frontend API base is not same-origin /api",
+  "alerts": [
+    {
+      "name": "Broken generation journey",
+      "firing": true,
+      "action": "Check frontend API base / edge; roll back"
+    },
+    {
+      "name": "Worker missing",
+      "firing": false,
+      "action": "Check worker logs and restart; reconcile leases"
+    },
+    {
+      "name": "API server errors",
+      "firing": false,
+      "action": "Inspect request logs and recent deployments"
+    },
+    {
+      "name": "Queue backlog",
+      "firing": false,
+      "action": "Check worker capacity and database locks"
+    },
+    {
+      "name": "Repeated access denials",
+      "firing": true,
+      "action": "Review request IDs and user authorization"
+    },
+    {
+      "name": "Rate limit triggered",
+      "firing": true,
+      "action": "Review access patterns and edge rate limits"
+    }
+  ],
+  "access_denials": 3,
+  "rate_limits": 6
+}

@@ -1,0 +1,21 @@
+digraph G {
+ graph [rankdir=LR,bgcolor="#ffffff",pad=.3,nodesep=.45,ranksep=.65,label="Video Studio | system architecture",labelloc=t,fontname="Arial Bold",fontsize=22];
+ node [shape=box,style="rounded,filled",fontname="Arial",fontsize=12,color="#52718d",fillcolor="#edf4f9",margin=".22,.13"];
+ edge [fontname="Arial",fontsize=10,color="#547188"];
+ user [label="Browser\nSynthetic user / operator"];
+ proxy [label="Nginx edge\nBody, method and IP limits"];
+ api [label="FastAPI\nAuthentication, validation,\nowner checks and reservation"];
+ queue [label="SQLite WAL volume\nDurable jobs + accounts\nTransaction / lease",fillcolor="#e4f1e7"];
+ worker [label="Separate worker\n4 slots, simulated generation"];
+ probe [label="Synthetic probe\nEvery 5 seconds"];
+ dash [label="Operator dashboard\nMetrics + actionable alerts"];
+ user -> proxy [label="HTTP loopback"];
+ proxy -> api [label="Private network"];
+ api -> queue [label="Create / read"];
+ queue -> worker [label="Atomic claim"];
+ worker -> queue [label="Complete / retry"];
+ probe -> proxy [label="Check UI + API"];
+ probe -> queue [label="Probe result"];
+ api -> dash [label="Admin only"];
+ queue -> api [label="Metrics + status"];
+}

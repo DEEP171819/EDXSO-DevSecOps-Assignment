@@ -1,0 +1,9 @@
+{
+  "detected_in_seconds": 0.76,
+  "probe": "Frontend API base is not same-origin /api",
+  "alert": {
+    "name": "Broken generation journey",
+    "firing": true,
+    "action": "Check frontend API base / edge; roll back"
+  }
+}

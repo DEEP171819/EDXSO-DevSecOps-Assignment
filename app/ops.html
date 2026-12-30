@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio operations</title>
+<style>
+*{box-sizing:border-box}body{font:15px system-ui,sans-serif;background:#101b2a;color:#eff5fa;margin:0}main{max-width:1050px;padding:34px;margin:auto}h1{font-size:30px;margin:0}p{color:#a9bbcd}input,button{font:inherit;padding:9px 12px;border-radius:5px;border:1px solid #567; background:#203348;color:white}button{cursor:pointer;background:#235d83}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.tile,section{background:#1a2a3b;border:1px solid #36495c;border-radius:10px;padding:16px}.tile span{display:block;color:#b8c6d4;font-size:13px}.tile strong{font-size:27px;display:block;margin-top:8px}.alert{display:grid;grid-template-columns:90px 1fr 2fr;gap:14px;align-items:center;padding:10px 0;border-top:1px solid #36495c}.firing{color:#ffb2aa;font-weight:700}.ok{color:#8bdcaa;font-weight:700}small{color:#b8c6d4}h2{margin:0 0 10px;font-size:18px}@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.alert{grid-template-columns:70px 1fr}}
+</style></head><body><main><h1>Studio operations</h1><p>Local demo · request metrics and security events use a rolling 60-second window</p><form id="login"><input id="token" type="password" placeholder="Operator token" autocomplete="off"><button>Refresh dashboard</button></form><p id="updated">Awaiting authentication</p><div class="grid" id="metrics"></div><section><h2>Actionable alerts</h2><p id="probe"></p><div id="alerts"></div></section></main>
+<script>
+const $=id=>document.getElementById(id);let token="";
+function tile(label,value){const div=document.createElement("div");div.className="tile";const span=document.createElement("span"),strong=document.createElement("strong");span.textContent=label;strong.textContent=value;div.append(span,strong);return div;}
+async function refresh(){if(!token)return;try{
+const res=await fetch("/api/ops",{headers:{Authorization:"Bearer "+token}});
+if(!res.ok)throw Error("Operator authentication failed");
+const d=await res.json();$("updated").textContent="Updated "+new Date().toLocaleTimeString();
+$("metrics").replaceChildren(...[["Requests / sec",d.request_rate],["Server error rate",d.error_rate+"%"],["p95 response",d.p95_ms+" ms"],["Queued jobs",d.queue_length],["Running jobs",d.running],["Healthy workers",d.workers],["Completed jobs",d.succeeded],["Job failure rate",d.job_failure_rate+"%"],["Access denials / throttles",d.access_denials+" / "+d.rate_limits]].map(x=>tile(...x)));
+$("probe").textContent=d.probe;
+$("alerts").replaceChildren(...d.alerts.map(a=>{const row=document.createElement("div");row.className="alert";const flag=document.createElement("span"),name=document.createElement("b"),action=document.createElement("small");flag.className=a.firing?"firing":"ok";flag.textContent=a.firing?"FIRING":"OK";name.textContent=a.name;action.textContent=a.action;row.append(flag,name,action);return row;}));
+}catch(e){$("updated").textContent=e.message;$("metrics").replaceChildren();$("alerts").replaceChildren();}}
+$("login").onsubmit=e=>{e.preventDefault();token=$("token").value;$("token").value="";refresh();};
+setInterval(refresh,2000);
+</script></body></html>

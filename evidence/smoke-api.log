@@ -1,0 +1,27 @@
+INFO:     Started server process [6]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+{"event": "request", "request_id": "d2f5d7088a024db79fc1831a878fe1fa", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/generate", "status": 202, "ms": 5.42}
+{"event": "request", "request_id": "e5ed4199ecd64539a81e5f0b3abdab50", "job_id": null, "path": "/api/account", "status": 200, "ms": 2.47}
+{"event": "request", "request_id": "f6d549f8f0294bc0b55e5e6accf51494", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 2.98}
+{"event": "request", "request_id": "196d1c3d56f44862b2422c28417e116d", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 3.02}
+{"event": "request", "request_id": "beb0969a85d6427ebded6de425062cae", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 1.74}
+{"event": "request", "request_id": "80ae251534d24c0396ca34e978b387ff", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 3.45}
+{"event": "request", "request_id": "cf64146617f94dce80a73c0ffb398bda", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 3.22}
+{"event": "request", "request_id": "9ad692a159544fdd982a103819a1c607", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 3.71}
+{"event": "request", "request_id": "5b6b67e484634e06aa5ae80d2ca7f9d7", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 2.73}
+{"event": "request", "request_id": "c276a9c721d9418a9f7b2a4a0a7a7ebb", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 8.49}
+{"event": "request", "request_id": "83db0c43000d42e496a529427529aba8", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 1.98}
+{"event": "request", "request_id": "6198581c93674338ad3da953369d4dc5", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 7.82}
+{"event": "request", "request_id": "3498614dffcf41948bef3b4028499700", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 10.62}
+{"event": "request", "request_id": "307f78461d524bb391ef61750cb19630", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 4.08}
+{"event": "request", "request_id": "0e726b836c5d41609569e7f07c2fe316", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 1.6}
+{"event": "request", "request_id": "035f9b64689f4483af1f68c5d38f327d", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 4.2}
+{"event": "request", "request_id": "d602fb3ca82549b2b512c0a2a2e3b237", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 1.65}
+{"event": "request", "request_id": "3029f968adfb48c58b8802dab480a195", "job_id": "9a364bb6a1b947a8a7f1ba58a27a58f5", "path": "/api/jobs/{id}", "status": 200, "ms": 3.4}
+{"event": "request", "request_id": "bc32998bd1214693954cc7e85df7557c", "job_id": null, "path": "/api/account", "status": 200, "ms": 1.93}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [6]
